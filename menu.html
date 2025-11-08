@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu Utama</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #cbd3ff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+    h1 {
+      color: #2b2e74;
+    }
+    .btn {
+      display: inline-block;
+      background: #4a5ee6;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 20px;
+      transition: background 0.2s;
+    }
+    .btn:hover {
+      background: #3548b3;
+    }
+    .logout {
+      background: #d9534f;
+      margin-top: 15px;
+    }
+    .logout:hover {
+      background: #b52a27;
+    }
+  </style>
+</head>
+<body>
+  <h1>Selamat Datang di Menu Utama!</h1>
+  <a href="daftar.html" class="btn">Lihat Daftar Kelompok</a>
+  <button class="btn logout" onclick="logout()">Logout</button>
+
+  <script>
+    // Cek apakah user sudah login
+    if (sessionStorage.getItem("loggedIn") !== "true") {
+      window.location.href = "index.html";
+    }
+
+    function logout() {
+      sessionStorage.removeItem("loggedIn");
+      window.location.href = "index.html";
+    }
+  </script>
+</body>
+</html>

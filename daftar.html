@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Kelompok Coding X-C</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #C4C6CC;
+      margin: 40px;
+      color: #333;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #545885;
+    }
+    table {
+      width: 90%;
+      margin: 0 auto;
+      border-collapse: collapse;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      background-color: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    thead {
+      background-color: #353966;
+      color: white;
+    }
+    th, td {
+      padding: 12px 15px;
+      text-align: center;
+      border: 1px solid #ddd;
+    }
+    tbody tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+    tbody tr:hover {
+      background-color: #d1f0d1;
+    }
+    caption {
+      caption-side: bottom;
+      padding: 10px;
+      font-style: italic;
+      color: #555;
+    }
+    .btn {
+      display: block;
+      width: fit-content;
+      margin: 20px auto;
+      background: #d9534f;
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background: #b52a27;
+    }
+  </style>
+</head>
+<body>
+  <h1>Daftar Nama-Nama Kelompok Coding X-C</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>No.</th>
+        <th>Kelompok 1</th>
+        <th>Kelompok 2</th>
+        <th>Kelompok 3</th>
+        <th>Kelompok 4</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td><td>Akram Syakur Sulaiman</td>
+        <td>Alisha Qotrun Nadia</td>
+        <td>Atika Wulandari Mukti</td>
+        <td>Elsa Rahma Kharisma Dewi</td>
+      </tr>
+      <tr>
+        <td>2</td><td>Aldyt Jevvan Oozora</td>
+        <td>Cantika Nur Choirunnisa</td>
+        <td>Dimas Satria Wicaksena</td>
+        <td>Erlangga Dwi Aprilianto</td>
+      </tr>
+      <tr>
+        <td>3</td><td>Arsena Satria Agung</td>
+        <td>Hanifah Nurul Sa'adah</td>
+        <td>Muhammad Reyzi Ramadan</td>
+        <td>Finka Yusnita Putri</td>
+      </tr>
+      <tr>
+        <td>4</td><td>Arra Aqila Quaneisha</td>
+        <td>Hannifah Tussadiah Chairunnisa</td>
+        <td>Muhammad Atha Ibrahim</td>
+        <td>Indriyany Sofiana Adriya</td>
+      </tr>
+      <tr>
+        <td>5</td><td>Muhammad Gibran Al 'Amin</td>
+        <td>Ihya Fathi Ramadhan</td>
+        <td>Muhammad Faza Fauzan</td>
+        <td>Keisa Fauziah Sobari</td>
+      </tr>
+      <tr>
+        <td>6</td><td>Nadia Syafa Safitri</td>
+        <td>Muhammad Nouval Apriliano</td>
+        <td>Nasya Zafirah Putri</td>
+        <td>Muhammad Akbar Wira Pratama</td>
+      </tr>
+      <tr>
+        <td>7</td><td>Nadiyya Lathifa Ulya</td>
+        <td>Nandira Zahra Safira</td>
+        <td>Rizki Apriliano</td>
+        <td>Nishyla Aprila Ramayanti</td>
+      </tr>
+      <tr>
+        <td>8</td><td>Reva Apriliani</td>
+        <td>Raniah Nadhifa Azalia</td>
+        <td>Rizky Alfariz Santoso</td>
+        <td>Tiara Syafa Gina Rc</td>
+      </tr>
+      <tr>
+        <td>9</td><td>Rizkia Wanof Althafunnisa</td>
+        <td>Tanaya Akyla Zayna</td>
+        <td>Zahra Putri Aprilia</td>
+        <td>Yusuf Syamil Purba</td>
+      </tr>
+    </tbody>
+    <caption>Daftar Nama-Nama Kelompok Coding X-C</caption>
+  </table>
+
+  <a href="menu.html" class="btn">Kembali Ke Menu</a>
+
+  <script>
+    // Cegah akses tanpa login
+    if (sessionStorage.getItem("loggedIn") !== "true") {
+      alert("Kamu harus login dulu!");
+      window.location.href = "index.html";
+    }
+  </script>
+</body>
+</html>
